@@ -4,57 +4,113 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AutoGid — щоденник водія</title>
-<meta name="description" content="Журнал ремонтів і ТО, нагадування, перевірка авто за VIN і підказки ШІ.">
-<meta name="theme-color" content="#F07A22">
+<meta name="description" content="Перевірка авто за VIN за даними МВС, журнал ремонтів і ТО, нагадування і підказки ШІ.">
+<meta name="theme-color" content="#0b0c0f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Manrope:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
-<body class="home">
+<body>
 
-<section class="hero">
-<nav class="bar">
-<a class="brand" href="./"><span class="logo">A</span>AUTOGID</a>
-<a class="btn-dark" href="mailto:support@autogid.app">Підтримка</a>
+<header class="nav wrap">
+<a class="brand" href="./"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/><circle cx="12" cy="16" r="1.2"/></svg></span>AutoGid</a>
+<nav class="links">
+<a href="#how">Як це працює</a>
+<a href="#features">Можливості</a>
+<a href="#plus">Ціни</a>
+<a href="#faq">Питання</a>
 </nav>
-<div class="hero-in">
-<h1>Ваше авто<br>під контролем</h1>
-<p class="lead">Журнал ремонтів, нагадування про ТО і страховку, перевірка за VIN і підказки ШІ.</p>
-<div class="soon"><span class="dot"></span>Скоро в App Store</div>
-<ul class="chips">
-<li>Журнал ТО</li>
-<li>Нагадування</li>
-<li>Фото чека → запис</li>
-<li>Перевірка за VIN</li>
-<li>Підказки ШІ</li>
-</ul>
+<a class="btn" href="#soon">Завантажити</a>
+</header>
+
+<main>
+
+<section class="hero wrap">
+<div class="hero-text">
+<span class="pill">Скоро в App Store</span>
+<h1>Перевір авто перед купівлею за&nbsp;10&nbsp;секунд</h1>
+<p class="lead">Власники, таксі, фарбування, ввезення — з реєстру МВС. А після купівлі — журнал ТО і нагадування.</p>
+<div class="stats">
+<div><b>6,3 млн</b><span>авто в базі</span></div>
+<div><b>з 2013</b><span>року історія</span></div>
+<div><b>0 грн</b><span>щоб почати</span></div>
+</div>
+</div>
+<div class="report" aria-label="Приклад перевірки">
+<div class="vin">TMBJG7NEXJ0066098</div>
+<div class="car">Skoda Octavia III</div>
+<div class="sub">2018 · 1.6 TDI · дизель</div>
+<div class="verdict ok">✓ Чиста історія</div>
+<div class="tiles">
+<div><b>2</b><span>власники</span></div>
+<div><b class="g">Не таксі</b><span>за весь час</span></div>
+<div><b>Сірий</b><span>колір не міняли</span></div>
+<div><b>2018</b><span>перша реєстрація</span></div>
+</div>
 </div>
 </section>
 
-<section class="cards">
-<a class="card" href="mailto:support@autogid.app">
-<span class="k">Підтримка</span>
-<b>support@autogid.app</b>
-<span class="go">Написати →</span>
-</a>
-<a class="card" href="privacy.html">
-<span class="k">Дані</span>
-<b>Політика конфіденційності</b>
-<span class="go">Відкрити →</span>
-</a>
-<a class="card" href="terms.html">
-<span class="k">Правила</span>
-<b>Умови користування</b>
-<span class="go">Відкрити →</span>
-</a>
+<section id="how" class="wrap block">
+<h2>Як це працює</h2>
+<div class="steps">
+<div class="step"><span class="num">1</span><h3>Введіть VIN</h3><p>17 символів з техпаспорта чи з-під лобового скла.</p></div>
+<div class="step"><span class="num">2</span><h3>Отримайте вердикт</h3><p>«Чиста історія» або «Зверніть увагу» — і чому: перекуп, таксі, фарбування.</p></div>
+<div class="step"><span class="num">3</span><h3>Перевірте ДТП і пробіг</h3><p>Одним натиском у carVertical чи AUTO.RIA — VIN уже скопійовано.</p></div>
+</div>
 </section>
 
-<footer class="foot">
-<div class="foot-in">
-<span class="brand light"><span class="logo">A</span>AUTOGID</span>
-<nav><a href="privacy.html">Конфіденційність</a><a href="terms.html">Умови</a><span>© 2026</span></nav>
+<section id="features" class="wrap block">
+<h2>Купили — ведіть</h2>
+<p class="sublead">Після перевірки програма лишається з вами на роки.</p>
+<div class="grid">
+<div class="card"><span class="ico">🔧</span><h3>Журнал ремонтів</h3><p>Що, коли, на якому пробігу і за скільки.</p></div>
+<div class="card"><span class="ico">⏰</span><h3>Нагадування</h3><p>Масло, ГРМ, гальма, страховка — вчасно.</p></div>
+<div class="card"><span class="ico">🧾</span><h3>Фото чека → запис</h3><p>Акт зі СТО розкладається по пунктах сам.</p></div>
+<div class="card"><span class="ico">✦</span><h3>Підказки ШІ</h3><p>Що стукає і що перевірити першим.</p></div>
+<div class="card"><span class="ico">📄</span><h3>Документи</h3><p>Поліс і техпаспорт завжди під рукою.</p></div>
+<div class="card"><span class="ico">📕</span><h3>Паспорт для продажу</h3><p>PDF з історією й чеками для покупця.</p></div>
 </div>
+</section>
+
+<section id="plus" class="wrap block">
+<h2 class="c">Безкоштовно — або з Plus</h2>
+<div class="plans">
+<div class="plan">
+<div class="pname">Безкоштовно</div>
+<div class="price">0 грн</div>
+<ul><li>Журнал, ТО і нагадування</li><li>Документи</li><li>Довідник симптомів</li><li>3 розбори ШІ на місяць</li></ul>
+</div>
+<div class="plan hot">
+<div class="pname">AutoGid Plus</div>
+<div class="price">129 грн<small> / міс</small></div>
+<div class="note">або 899 грн на рік · 7 днів безкоштовно</div>
+<ul><li>Історія авто за VIN</li><li>Фото чека → запис</li><li>Паспорт для продажу</li><li>Хмара і кілька авто</li><li>30 розборів ШІ на місяць</li></ul>
+</div>
+</div>
+</section>
+
+<section id="faq" class="wrap block narrow">
+<h2 class="c">Питання</h2>
+<details><summary>Звідки дані за VIN?</summary><p>З відкритого реєстру МВС на data.gov.ua. ДТП і пробігу там немає — для цього є кнопки carVertical і AUTO.RIA.</p></details>
+<details><summary>Де зберігаються мої дані?</summary><p>На вашому телефоні. У хмару — лише з Plus і акаунтом. Деталі — у <a href="privacy.html">політиці конфіденційності</a>.</p></details>
+<details><summary>Як скасувати підписку?</summary><p>У налаштуваннях Apple ID → Підписки. Доступ лишається до кінця оплаченого періоду.</p></details>
+<details><summary>Коли на Android?</summary><p>Після запуску в App Store.</p></details>
+</section>
+
+<section id="soon" class="wrap block">
+<div class="cta">
+<h2>Скоро в App Store</h2>
+<p>Є питання чи ідея? Напишіть нам.</p>
+<a class="btn white" href="mailto:support@autogid.app">support@autogid.app</a>
+</div>
+</section>
+
+</main>
+
+<footer class="foot wrap">
+<span>© 2026 AutoGid — щоденник водія</span>
+<nav><a href="privacy.html">Політика конфіденційності</a><a href="terms.html">Умови користування</a><a href="mailto:support@autogid.app">support@autogid.app</a></nav>
 </footer>
 
 </body>
