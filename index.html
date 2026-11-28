@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AutoGid — щоденник водія</title>
-<meta name="description" content="Перевірка авто за VIN за даними МВС, журнал ремонтів і ТО, нагадування і підказки ШІ.">
+<meta name="description" content="Щоденник водія: журнал ремонтів і ТО, нагадування, документи, підказки ШІ і перевірка авто за VIN.">
 <meta name="theme-color" content="#0b0c0f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
 <header class="nav wrap">
 <a class="brand" href="./"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/><circle cx="12" cy="16" r="1.2"/></svg></span>AutoGid</a>
 <nav class="links">
-<a href="#how">Як це працює</a>
 <a href="#features">Можливості</a>
+<a href="#vin">Перевірка VIN</a>
 <a href="#plus">Ціни</a>
 <a href="#faq">Питання</a>
 </nav>
@@ -28,13 +28,62 @@
 
 <section class="hero wrap">
 <div class="hero-text">
-<span class="pill">Скоро в App Store</span>
-<h1>Перевір авто перед купівлею за&nbsp;10&nbsp;секунд</h1>
-<p class="lead">Власники, таксі, фарбування, ввезення — з реєстру МВС. А після купівлі — журнал ТО і нагадування.</p>
+<span class="pill">Скоро в App Store і Google Play</span>
+<h1>Щоденник вашого авто</h1>
+<p class="lead">Ремонти, ТО, витрати і документи — в одному місці. Програма сама нагадає, що і коли міняти.</p>
+<div class="hero-cta">
+<a class="btn big" href="#soon">Завантажити</a>
+<a class="btn ghost big" href="#features">Що вміє</a>
+</div>
+</div>
+<div class="phone" aria-label="Головний екран програми">
+<div class="ph-top">Octavia ▾</div>
+<div class="ph-card">
+<div class="ph-k">SKODA</div>
+<div class="ph-t">Skoda Octavia III</div>
+<div class="ph-s">2018 · 1.6 TDI · 115 к.с.</div>
+</div>
+<div class="ph-card">
+<div class="ph-k">ПРОБІГ</div>
+<div class="ph-big">157 800 <small>км</small></div>
+</div>
+<div class="ph-card row"><div><b>Масло двигуна</b><span>через 1 200 км</span></div><em class="warn">скоро</em></div>
+<div class="ph-card row"><div><b>Страховка</b><span>до 14 березня</span></div><em class="ok">ок</em></div>
+<div class="ph-card row"><div><b>Гальмівна рідина</b><span>через 8 місяців</span></div><em class="ok">ок</em></div>
+</div>
+</section>
+
+<section id="how" class="wrap block">
+<h2>Як це працює</h2>
+<div class="steps">
+<div class="step"><span class="num">1</span><h3>Додайте авто</h3><p>Введіть VIN — марка, модель і двигун заповняться самі.</p></div>
+<div class="step"><span class="num">2</span><h3>Записуйте ремонти</h3><p>Або просто сфотографуйте чек зі СТО — запис зробиться сам.</p></div>
+<div class="step"><span class="num">3</span><h3>Отримуйте нагадування</h3><p>Масло, ГРМ, гальма, страховка — програма скаже, коли час.</p></div>
+</div>
+</section>
+
+<section id="features" class="wrap block">
+<h2>Усе про авто — в одному місці</h2>
+<p class="sublead">Без нотаток, таблиць і пошуку чеків по шухлядах.</p>
+<div class="grid">
+<div class="card"><span class="ico">🔧</span><h3>Журнал ремонтів</h3><p>Що, коли, на якому пробігу і за скільки.</p></div>
+<div class="card"><span class="ico">⏰</span><h3>Нагадування</h3><p>Регламент ТО під ваше авто — вчасно.</p></div>
+<div class="card"><span class="ico">🧾</span><h3>Фото чека → запис</h3><p>Акт зі СТО розкладається по пунктах сам.</p></div>
+<div class="card"><span class="ico">✦</span><h3>Підказки ШІ</h3><p>Що стукає і що перевірити першим.</p></div>
+<div class="card"><span class="ico">📄</span><h3>Документи</h3><p>Поліс і техпаспорт завжди під рукою.</p></div>
+<div class="card"><span class="ico">📕</span><h3>Паспорт для продажу</h3><p>PDF з історією й чеками — покупець бачить, що авто доглянуте.</p></div>
+</div>
+</section>
+
+<section id="vin" class="wrap block">
+<div class="vinbox">
+<div class="vin-text">
+<div class="kicker">ПЕРЕД КУПІВЛЕЮ</div>
+<h2>Перевірте авто за VIN</h2>
+<p>Власники, таксі, фарбування і ввезення — з реєстру МВС. Звіт про ДТП і пробіг — у наших партнерів прямо з програми.</p>
 <div class="stats">
 <div><b>6,3 млн</b><span>авто в базі</span></div>
 <div><b>з 2013</b><span>року історія</span></div>
-<div><b>0 грн</b><span>щоб почати</span></div>
 </div>
 </div>
 <div class="report" aria-label="Приклад перевірки">
@@ -49,27 +98,6 @@
 <div><b>2018</b><span>перша реєстрація</span></div>
 </div>
 </div>
-</section>
-
-<section id="how" class="wrap block">
-<h2>Як це працює</h2>
-<div class="steps">
-<div class="step"><span class="num">1</span><h3>Введіть VIN</h3><p>17 символів з техпаспорта чи з-під лобового скла.</p></div>
-<div class="step"><span class="num">2</span><h3>Отримайте вердикт</h3><p>«Чиста історія» або «Зверніть увагу» — і чому: перекуп, таксі, фарбування.</p></div>
-<div class="step"><span class="num">3</span><h3>Перевірте ДТП і пробіг</h3><p>Одним натиском у carVertical чи AUTO.RIA — VIN уже скопійовано.</p></div>
-</div>
-</section>
-
-<section id="features" class="wrap block">
-<h2>Купили — ведіть</h2>
-<p class="sublead">Після перевірки програма лишається з вами на роки.</p>
-<div class="grid">
-<div class="card"><span class="ico">🔧</span><h3>Журнал ремонтів</h3><p>Що, коли, на якому пробігу і за скільки.</p></div>
-<div class="card"><span class="ico">⏰</span><h3>Нагадування</h3><p>Масло, ГРМ, гальма, страховка — вчасно.</p></div>
-<div class="card"><span class="ico">🧾</span><h3>Фото чека → запис</h3><p>Акт зі СТО розкладається по пунктах сам.</p></div>
-<div class="card"><span class="ico">✦</span><h3>Підказки ШІ</h3><p>Що стукає і що перевірити першим.</p></div>
-<div class="card"><span class="ico">📄</span><h3>Документи</h3><p>Поліс і техпаспорт завжди під рукою.</p></div>
-<div class="card"><span class="ico">📕</span><h3>Паспорт для продажу</h3><p>PDF з історією й чеками для покупця.</p></div>
 </div>
 </section>
 
@@ -92,15 +120,15 @@
 
 <section id="faq" class="wrap block narrow">
 <h2 class="c">Питання</h2>
-<details><summary>Звідки дані за VIN?</summary><p>З відкритого реєстру МВС на data.gov.ua. ДТП і пробігу там немає — для цього є кнопки carVertical і AUTO.RIA.</p></details>
-<details><summary>Де зберігаються мої дані?</summary><p>На вашому телефоні. У хмару — лише з Plus і акаунтом. Деталі — у <a href="privacy.html">політиці конфіденційності</a>.</p></details>
-<details><summary>Як скасувати підписку?</summary><p>У налаштуваннях Apple ID → Підписки. Доступ лишається до кінця оплаченого періоду.</p></details>
-<details><summary>Коли на Android?</summary><p>Після запуску в App Store.</p></details>
+<details><summary>Чи потрібна реєстрація?</summary><p>Ні. Журнал і нагадування працюють одразу, без акаунта.</p></details>
+<details><summary>Де зберігаються мої дані?</summary><p>На вашому телефоні, а з Plus — ще й у захищеній хмарі. Деталі — у <a href="privacy.html">політиці конфіденційності</a>.</p></details>
+<details><summary>Що покаже перевірка за VIN?</summary><p>Історію реєстрацій з реєстру МВС: власників, таксі, зміну кольору, ввезення. Звіт про ДТП і пробіг можна замовити в наших партнерів carVertical і AUTO.RIA прямо з програми.</p></details>
+<details><summary>Як скасувати підписку?</summary><p>У налаштуваннях підписок App Store або Google Play. Доступ лишається до кінця оплаченого періоду.</p></details>
 </section>
 
 <section id="soon" class="wrap block">
 <div class="cta">
-<h2>Скоро в App Store</h2>
+<h2>Скоро в App Store і Google Play</h2>
 <p>Є питання чи ідея? Напишіть нам.</p>
 <a class="btn white" href="mailto:support@autogid.app">support@autogid.app</a>
 </div>
